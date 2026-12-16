@@ -38,3 +38,6 @@ The screening datasets should be obtained from their respective providers in acc
 The original trained models, fitted preprocessing objects and dataset partitions are available through Zenodo:
 
 https://doi.org/10.5281/zenodo.25286281
+
+
+The source code in this repository is distributed under the MIT Licence. Third-party datasets remain subject to their respective providers' licensing and usage terms. Archived model artifacts are subject to the licence specified in the associated Zenodo record.
