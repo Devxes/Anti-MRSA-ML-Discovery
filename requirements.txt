@@ -1,0 +1,14 @@
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+scikit-learn==1.5.2
+rdkit==2024.9.4
+tensorflow==2.18.0
+keras==3.8.0
+matplotlib
+seaborn
+shap
+joblib
+tqdm
+openpyxl
+ipython
