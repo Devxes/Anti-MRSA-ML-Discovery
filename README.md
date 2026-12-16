@@ -16,3 +16,25 @@ The archive (`Anti-MRSA_Model_Artifacts.zip`) contains:
 - The original dataset with training, validation and test assignments.
 
 These artifacts enable the screening and explainability workflows to be performed without retraining the models or refitting the preprocessing transformations.
+
+## Virtual Screening Datasets
+
+### ZINC compound library
+
+The ZINC database (https://zinc.docking.org/) was used for large-scale virtual screening of 13,188,658 compounds.
+
+The screening workflow processes the molecular library in 14 CSV chunks containing compound identifiers and SMILES representations.
+
+### FDA-approved drug library
+
+The FDA-approved drug library was obtained from DrugBank (https://go.drugbank.com/).
+
+Following molecular structure processing and feature eligibility assessment, 2,638 compounds were screened using the four trained models.
+
+The screening datasets should be obtained from their respective providers in accordance with their data access and licensing terms.
+
+### Trained Models and Dataset Partitions
+
+The original trained models, fitted preprocessing objects and dataset partitions are available through Zenodo:
+
+https://doi.org/10.5281/zenodo.25286281
