@@ -42,3 +42,38 @@ https://doi.org/10.5281/zenodo.25286281
 ### Licence
 
 The source code in this repository is distributed under the MIT Licence. Third-party datasets remain subject to their respective providers' licensing and usage terms. Archived model artifacts are subject to the licence specified in the associated Zenodo record.
+
+# Computational Workflow
+
+## Environment Setup
+
+Install the required Python dependencies from the repository root:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Notebook Execution Order
+
+| Notebook | Purpose |
+|---|---|
+| 01 | Data preparation and feature selection |
+| 02 | Model training and performance evaluation |
+| 03 | Large-scale ZINC virtual screening |
+| 04 | FDA-approved drug virtual screening |
+| 05 | Post-screening analysis and candidate prioritisation |
+| 06 | Global and local model explainability |
+
+## Using the Original Trained Models
+
+The original trained models, fitted preprocessing objects and dataset partitions are archived on Zenodo:
+
+https://doi.org/10.5281/zenodo.25286281
+
+Users wishing to apply the original trained models can obtain these artifacts without repeating model training.
+
+The virtual screening workflows additionally require the corresponding molecular libraries, as described in `data/README.md`.
+
+## Reproducibility
+
+The notebooks document the computational methodology, including molecular feature generation, preprocessing, model development, virtual screening, candidate prioritisation and SHAP-based model interpretation.
