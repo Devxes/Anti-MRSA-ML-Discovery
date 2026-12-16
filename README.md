@@ -14,6 +14,8 @@ The archive (`Anti-MRSA_Model_Artifacts.zip`) contains:
 - Two fitted descriptor imputers and two fitted standardisation objects.
 - The preprocessing configuration and frozen model manifest.
 - The original dataset with training, validation and test assignments.
+- Frozen dataset partition identifiers.
+- Prepared model-specific input matrices.
 
 These artifacts enable the screening and explainability workflows to be performed without retraining the models or refitting the preprocessing transformations.
 
@@ -84,7 +86,7 @@ Download `Anti-MRSA_Model_Artifacts.zip` from the associated Zenodo record:
 
 https://doi.org/10.5281/zenodo.25286281
 
-Extract and organise the archived files according to the following repository structure:
+Extract the archive directly into the repository root, preserving the supplied `outputs/` directory structure, as shown below. No manual file renaming or reorganisation is required.
 
 ```text
 Anti-MRSA-ML-Discovery/
@@ -112,13 +114,6 @@ Anti-MRSA-ML-Discovery/
         ├── NN2_MIC8.keras
         └── Model_Manifest.json
 ```
-
-After extraction, rename the following files to match the notebook conventions:
-
-| Archived filename | Required filename |
-|---|---|
-| Master_Dataset_With_Splits.csv | 04_Master_Dataset_With_Splits.csv |
-| Frozen_Model_Manifest.json | Model_Manifest.json |
 
 The archived artifacts provide the original trained models, fitted preprocessing transformations, prepared model inputs and dataset partitions, allowing users to work with the original models without repeating model training.
 
