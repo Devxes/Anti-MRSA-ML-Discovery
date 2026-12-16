@@ -77,3 +77,49 @@ The virtual screening workflows additionally require the corresponding molecular
 ## Reproducibility
 
 The notebooks document the computational methodology, including molecular feature generation, preprocessing, model development, virtual screening, candidate prioritisation and SHAP-based model interpretation.
+
+## Model Artifact Installation
+
+Download `Anti-MRSA_Model_Artifacts.zip` from the associated Zenodo record:
+
+https://doi.org/10.5281/zenodo.25286281
+
+Extract and organise the archived files according to the following repository structure:
+
+```text
+Anti-MRSA-ML-Discovery/
+├── README.md
+├── LICENSE
+├── requirements.txt
+├── data/
+│   └── MRSA_Dataset.csv
+├── notebooks/
+└── outputs/
+    ├── 04_Master_Dataset_With_Splits.csv
+    ├── 04_Frozen_Dataset_Splits.joblib
+    ├── Model_Inputs/
+    │   └── Frozen_Model_Inputs.joblib
+    ├── Preprocessing/
+    │   ├── Initial_Descriptor_Imputer.joblib
+    │   ├── NN1_StandardScaler.joblib
+    │   ├── Expanded_Descriptor_Imputer.joblib
+    │   ├── Expanded_StandardScaler.joblib
+    │   └── Preprocessing_Configuration.json
+    └── Trained_Models/
+        ├── RF1_MIC4.pkl
+        ├── NN1_MIC8.keras
+        ├── RF2_MIC8.pkl
+        ├── NN2_MIC8.keras
+        └── Model_Manifest.json
+```
+
+After extraction, rename the following files to match the notebook conventions:
+
+| Archived filename | Required filename |
+|---|---|
+| Master_Dataset_With_Splits.csv | 04_Master_Dataset_With_Splits.csv |
+| Frozen_Model_Manifest.json | Model_Manifest.json |
+
+The archived artifacts provide the original trained models, fitted preprocessing transformations, prepared model inputs and dataset partitions, allowing users to work with the original models without repeating model training.
+
+For notebook execution instructions, refer to `notebooks/README.md`. For screening dataset information, refer to `data/README.md`.
