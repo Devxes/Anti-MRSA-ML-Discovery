@@ -12,7 +12,7 @@ The archive (`Anti-MRSA_Model_Artifacts.zip`) contains:
 
 - Four trained models (RF1, NN1, RF2 and NN2).
 - Two fitted descriptor imputers and two fitted standardisation objects.
-- The preprocessing configuration and frozen model manifest.
+- The molecular feature configuration, preprocessing configuration and frozen model manifest.
 - The original dataset with training, validation and test assignments.
 - Frozen dataset partition identifiers.
 - Prepared model-specific input matrices.
@@ -99,6 +99,7 @@ Anti-MRSA-ML-Discovery/
 └── outputs/
     ├── 04_Master_Dataset_With_Splits.csv
     ├── 04_Frozen_Dataset_Splits.joblib
+    ├── 04_Feature_Configuration.json
     ├── Model_Inputs/
     │   └── Frozen_Model_Inputs.joblib
     ├── Preprocessing/
